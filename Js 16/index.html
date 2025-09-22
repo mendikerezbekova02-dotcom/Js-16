@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link rel="stylesheet" href="./style.css" />
+	</head>
+	<body class="flex flex-col justify-center items-center h-[100vh]" id="top">
+		<div class="relative">
+			<h1 class="text-[32px] font-bold">Async/await, try catch</h1>
+			<h1 class="text-[30px] font-semibold">Random Fact</h1>
+			<div class="loader">
+				<div></div>
+				<div></div>
+				<div></div>
+				<div></div>
+				<div></div>
+				<div></div>
+				<div></div>
+			</div>
+			<div id="loading" class="text-[30px]"></div>
+			<div>
+				<h2
+					class="w-[300px] h-[250px] object-cover object-center"
+					id="dogImage"
+				></h2>
+			</div>
+			<div class="border-[4px] border-[black] w-[290px] h-[195px] shadow-xl">
+				<img src="./Без названия (6).jpeg" alt="" />
+			</div>
+			<button
+				id="changeFact"
+				class="border cursor-pointer mt-3 py-4 px-12 font-medium hover:bg-[#CBE896]"
+			>
+				Change Fact
+			</button>
+
+			<div>
+				<img
+					id="sun"
+					class="w-[200px] absolute left-[900px] bottom-[100px]"
+					src="./asd.jpeg"
+					alt=""
+				/>
+			</div>
+			<div>
+				<img
+					id="moon"
+					class="w-[150px] absolute left-[700px] bottom-[130px]"
+					src="./bnm.jpeg"
+					alt=""
+				/>
+			</div>
+		</div>
+
+		<script src="./app.js"></script>
+	</body>
+</html>
